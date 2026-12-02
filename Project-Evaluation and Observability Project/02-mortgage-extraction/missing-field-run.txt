@@ -1,0 +1,38 @@
+Command: mortgage-extract fixtures\documents\income_missing_bonus.txt --mode replay --verbose
+mortgage-extract.exe : mortgage_extractor.pipeline: classify: model=claude-haiku-4-5-20251001 in=1536 out=97 
+type=income_verification
+At line:2 char:774
++ ... tent $path; & (Join-Path $envPath 'Scripts\mortgage-extract.exe') $ru ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (mortgage_extrac...me_verification:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+mortgage_extractor.pipeline: extract: model=claude-haiku-4-5-20251001 in=3695 out=190 tool=extract_income_verification
+{
+  "extraction": {
+    "borrower": {
+      "full_name": "Daniel R. Whitfield",
+      "coborrower_name": null,
+      "ssn_last4": null,
+      "date_of_birth": null,
+      "email": null,
+      "phone": null
+    },
+    "property": null,
+    "loan": null,
+    "income": {
+      "base_monthly": 5673.08,
+      "bonus_monthly": null,
+      "bonus_ytd": null,
+      "commission_monthly": null,
+      "overtime_monthly": null,
+      "other_monthly": null,
+      "stated_monthly_total": null
+    }
+  },
+  "validation": {
+    "consistent": true,
+    "discrepancies": []
+  }
+}
+Exit code: 0

@@ -1,0 +1,3 @@
+Perturbation: endorsements=None (required field absent in recorded model response)
+Outcome: {'policy_id': 'POL-2025-009', 'field': 'endorsements', 'category': 'missing_source', 'detected_pattern': 'endorsements_absent', 'reason': "Field 'endorsements' returned null — the source document does not contain this information. Retry is futile; escalate to human review."}
+api_calls: 1

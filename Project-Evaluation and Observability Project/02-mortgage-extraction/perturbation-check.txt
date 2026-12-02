@@ -1,0 +1,2 @@
+Perturbation: stated_monthly_total 10892.17 -> 11392.17
+consistent=False; discrepancies=[{'field': 'total_monthly_income', 'calculated': 9642.17, 'stated': 11392.17, 'delta': -1750.0}]

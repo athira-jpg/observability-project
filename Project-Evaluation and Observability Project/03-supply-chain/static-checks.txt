@@ -1,0 +1,4 @@
+Command: mypy supply_chain_risk/
+Success: no issues found in 8 source files
+Command: ruff check supply_chain_risk/ tests/
+All checks passed!

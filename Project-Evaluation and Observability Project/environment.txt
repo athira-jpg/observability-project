@@ -1,0 +1,15 @@
+Environment
+===========
+Project root: /observability-project
+Operating system: Windows 11 Enterprise (build 26200.0)
+Python: 3.14.4
+Date run: 2026-12-02
+Setup: Separate virtual environments for each final-exercise solution, stored at
+%LOCALAPPDATA%\observability-project-venvs because the nested Windows project paths
+exceeded MAX_PATH during dependency installation. Each project is installed editable
+from its final-exercise solution folder with dev dependencies. Supply-chain embedding
+model is local.
+API mode: Offline/replay where supported. The ANTHROPIC_API_KEY and
+ANTHROPIC_BASE_URL variables were not available to the execution process, so no
+live API requests were made.
+Screenshots are not included; capture at least one per system before final upload.

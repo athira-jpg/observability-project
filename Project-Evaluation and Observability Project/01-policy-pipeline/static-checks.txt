@@ -1,0 +1,5 @@
+Command: mypy policy_extractor/
+Success: no issues found in 11 source files
+Command: ruff check policy_extractor/ tests/
+All checks passed!
+Exit codes: mypy=0 ruff=0
